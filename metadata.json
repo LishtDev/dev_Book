@@ -1,0 +1,6 @@
+{
+  "name": "DevBook",
+  "description": "Tous tes projets. Tous tes liens. Un seul endroit. Cahier numérique pour développeurs.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

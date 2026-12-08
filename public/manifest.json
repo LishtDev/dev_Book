@@ -1,0 +1,18 @@
+{
+  "name": "DevBook — Cahier numérique développeur",
+  "short_name": "DevBook",
+  "description": "Tous tes projets. Tous tes liens. Un seul endroit.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#EFE8DA",
+  "theme_color": "#3B2820",
+  "orientation": "portrait-primary",
+  "icons": [
+    {
+      "src": "/icons/devbook-icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
